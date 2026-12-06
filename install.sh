@@ -30,7 +30,7 @@ require curl "please install curl"
 require zsh  "please install zsh"
 require tmux "please install tmux"
 require fzf  "please install: https://github.com/junegunn/fzf#installation"
-require ag   "please install: https://github.com/ggreer/the_silver_searcher#installing"
+# require ag   "please install: https://github.com/ggreer/the_silver_searcher#installing"
 
 # fd is shipped as "fdfind" on Debian/Ubuntu; accept either name.
 if ! command -v fd >/dev/null 2>&1 && ! command -v fdfind >/dev/null 2>&1; then
